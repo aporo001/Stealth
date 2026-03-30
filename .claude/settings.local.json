@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java -version)",
+      "Bash(gradle --version)",
+      "Bash(echo $ANDROID_HOME)",
+      "Bash(pkg list-installed:*)",
+      "Bash(chmod +x /data/data/com.termux/files/home/secret-profile/gradlew)"
+    ]
+  }
+}

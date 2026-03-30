@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Secure Vault</string>
+
+    <!-- Launcher -->
+    <string name="enter_pin">Enter your PIN to continue</string>
+    <string name="pin_hint">PIN</string>
+    <string name="unlock">Unlock</string>
+    <string name="wrong_pin">Incorrect PIN</string>
+
+    <!-- Setup -->
+    <string name="setup_title">First Time Setup</string>
+    <string name="setup_description">Set up two PINs: one to unlock your workspace, and one emergency wipe PIN that deletes all data.</string>
+    <string name="setup_unlock_section">Unlock PIN</string>
+    <string name="setup_unlock_pin">Unlock PIN (min. 4 digits)</string>
+    <string name="setup_unlock_confirm">Confirm Unlock PIN</string>
+    <string name="setup_wipe_section">Emergency Wipe PIN</string>
+    <string name="setup_wipe_warning">⚠ Entering this PIN will permanently delete all workspace data. Cannot be undone.</string>
+    <string name="setup_wipe_pin">Wipe PIN (min. 4 digits)</string>
+    <string name="setup_wipe_confirm">Confirm Wipe PIN</string>
+    <string name="setup_save">Save and Continue</string>
+    <string name="setup_complete">Setup complete</string>
+    <string name="setup_error">Setup failed. Please try again.</string>
+    <string name="setup_pin_too_short">PIN must be at least 4 digits</string>
+    <string name="setup_unlock_mismatch">Unlock PINs do not match</string>
+    <string name="setup_wipe_mismatch">Wipe PINs do not match</string>
+    <string name="setup_pins_same">Unlock and Wipe PINs must be different</string>
+
+    <!-- Workspace -->
+    <string name="workspace_title">Secure Workspace</string>
+    <string name="workspace_no_profile">No Work Profile</string>
+    <string name="workspace_no_profile_desc">No work profile found. Create one to isolate your secure apps.</string>
+    <string name="workspace_create_profile">Create Work Profile</string>
+    <string name="workspace_provision_failed">Failed to create work profile</string>
+    <string name="workspace_provision_not_supported">Work Profile not supported on this device</string>
+    <string name="workspace_no_apps">No apps in work profile.\nInstall apps to get started.</string>
+    <string name="workspace_launch_failed">Cannot launch app</string>
+    <string name="lock">Lock</string>
+    <string name="refresh">Refresh</string>
+    <string name="manage_apps">Manage Apps</string>
+
+    <!-- App Manager -->
+    <string name="app_manager_title">Manage Work Apps</string>
+    <string name="app_manager_count">%1$d of %2$d apps enabled in Work Profile</string>
+    <string name="app_manager_count_placeholder">Loading apps…</string>
+    <string name="app_manager_open_play_store">Play Store (Work)</string>
+    <string name="app_manager_empty">No apps found</string>
+    <string name="app_manager_enabled">%1$s enabled in Work Profile</string>
+    <string name="app_manager_disabled">%1$s hidden from Work Profile</string>
+    <string name="app_manager_failed">Cannot change %1$s — try via Play Store (Work)</string>
+    <string name="app_manager_playstore_unavailable">Play Store not available in Work Profile.\nInstall it first via provisioning.</string>
+    <string name="badge_system">SYSTEM</string>
+    <string name="app_manager_not_profile_owner">App Manager must run in Work Profile.\nOpen it via the Workspace screen.</string>
+    <string name="app_manager_cross_profile_error">Cannot open App Manager in Work Profile.\nMake sure Work Profile is set up first.</string>
+    <string name="device_admin_description">Allows the app to lock the screen immediately when you leave the secure workspace, preventing unauthorized access to your Work Profile.</string>
+</resources>

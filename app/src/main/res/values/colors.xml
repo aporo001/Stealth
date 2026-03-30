@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand colors — dark theme -->
+    <color name="primary">#5B8DEF</color>
+    <color name="primary_variant">#3D6FD4</color>
+    <color name="secondary">#03DAC6</color>
+
+    <!-- Background -->
+    <color name="background">#121212</color>
+    <color name="surface">#1E1E1E</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+
+    <!-- Semantic -->
+    <color name="error">#CF6679</color>
+    <color name="divider">#2A2A2A</color>
+
+    <!-- Status bar -->
+    <color name="colorPrimaryDark">#0A0A0A</color>
+</resources>
